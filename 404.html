@@ -3,59 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Page not found – RandomPixxel Studios</title>
-  <meta name="description" content="RandomPixxel Studios – apps and Minecraft mods, made with love.">
-  <meta name="theme-color" content="#000000">
+  <title>Page not found – Random Pixxel Studios</title>
+  <meta name="description" content="This page does not exist.">
+  <meta name="theme-color" content="#131110">
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/style.css?v=17">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=37">
   <link rel="icon" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <script src="/assets/consent.js?v=5" defer></script>
-  <script src="/assets/menu.js?v=1" defer></script>
+  <script src="/assets/consent.js?v=37" defer></script>
+  <script src="/assets/menu.js?v=37" defer></script>
+  <script src="/assets/site.js?v=37" defer></script>
+  <script src="/assets/game.js?v=37" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="wrap">
-      <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="41" height="22">RandomPixxel Studios</a>
-      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="w">
+      <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="41" height="22">Random Pixxel Studios</a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
       <nav aria-label="Main">
-        <a href="/#projects">Projects</a>
-        <a href="/legal.html">Legal</a>
-        <a class="btn sm" href="/#contact">Contact</a>
+        <div class="dd"><button type="button" aria-expanded="false" aria-controls="projects-menu">Projects</button><div class="pop" id="projects-menu"><div><b>Apps</b><a href="/SimpleDart/">Simple Dart</a><a href="/CamDistanceMeter/">Cam Distance Meter</a></div><div><b>Minecraft mods</b><a href="/X-To-Xray/">X To Xray</a><a href="/#mc-skins">MC Skins</a></div></div></div>
+        <a href="/legal.html">Legal</a><a href="/#contact">Contact</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero notfound">
-      <div class="bg"></div>
-      <div class="wrap">
-        <div class="nf-code" aria-hidden="true">404</div>
-        <div class="kicker">Error 404</div>
-        <h1>Lost a pixel?</h1>
-        <p class="lead">The page you are looking for doesn't exist or has been moved. Maybe one of these helps:</p>
-        <div class="nf-links">
-          <a class="btn" href="/">Back to homepage</a>
-          <a class="btn ghost" href="/#projects">Projects</a>
-          <a class="btn ghost" href="/discord/">Discord</a>
-          <a class="btn ghost" href="/#contact">Contact</a>
+    <section class="band red" style="min-height:100svh;padding-top:120px"><div class="w split">
+      <div><h1 style="font-size:clamp(3.4rem,8.4vw,8.6rem)">Missed the board.</h1><p class="p">This page doesn't exist (error 404) or has moved. Throw another one, or go back.</p><div class="bs"><a class="b" href="/">Homepage</a><a class="b o" href="/#contact">Contact</a></div></div>
+      <div class="game">
+          <p class="gt">Play it here, right now</p>
+          <div class="stage"><button class="board" type="button" aria-label="Dartboard. Press to throw a dart."><img src="/assets/sd/board.webp" alt="" width="1200" height="1200"></button><canvas class="darts" aria-hidden="true"></canvas><span class="aim" aria-hidden="true"></span><span class="tip" aria-hidden="true">Tap to throw</span></div>
+          <p class="msg" aria-live="polite">First to zero wins. Three darts per turn.</p>
+          <ul class="pl"></ul>
+          <div class="gb"><button class="b l add" type="button">Add player</button><button class="b o again" type="button">New game</button></div>
+          <div class="fxs"><span>See the animations:</span><button type="button" data-fx="1">Double</button><button type="button" data-fx="0">Triple</button><button type="button" data-fx="2">Bull</button><button type="button" data-fx="3">Bullseye</button><button type="button" data-fx="4">180</button></div>
         </div>
-      </div>
-    </section>
+    </div></section>
   </main>
-
   <footer>
-    <div class="wrap">
-      <span>© 2026 RandomPixxel Studios – John Weide</span>
-      <nav aria-label="Footer">
-        <a href="/legal.html#website">Legal Notice</a>
-        <a href="/legal.html#website-privacy">Privacy</a>
-        <a href="#" data-cookie-settings>Cookie settings</a>
-        <a href="/discord/">Discord</a>
-        <a href="mailto:randompixxelstudios@gmail.com">Contact</a>
-      </nav>
+    <div class="w">
+      <span>© 2027 Random Pixxel Studios, John Weide</span>
+      <nav aria-label="Footer"><a href="/legal/notice.html">Legal notice</a><a href="/legal/privacy.html">Website privacy policy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:randompixxelstudios@gmail.com">Contact</a></nav>
     </div>
   </footer>
 </body>

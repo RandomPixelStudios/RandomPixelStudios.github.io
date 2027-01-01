@@ -3,36 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>RandomPixxel Studios</title>
-  <meta name="description" content="RandomPixxel Studios – apps and Minecraft mods, made with love.">
-  <meta name="theme-color" content="#000000">
+  <title>Random Pixxel Studios</title>
+  <meta name="description" content="Simple Dart, X To Xray and Cam Distance Meter: free Android apps and a Minecraft mod by Random Pixxel Studios.">
+  <meta name="theme-color" content="#131110">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="RandomPixxel Studios">
-  <meta property="og:title" content="RandomPixxel Studios">
-  <meta property="og:description" content="RandomPixxel Studios – apps and Minecraft mods, made with love.">
+  <meta property="og:site_name" content="Random Pixxel Studios">
+  <meta property="og:title" content="Random Pixxel Studios">
+  <meta property="og:description" content="Simple Dart, X To Xray and Cam Distance Meter: free Android apps and a Minecraft mod by Random Pixxel Studios.">
   <meta property="og:url" content="https://randompixelstudios.github.io/">
   <meta property="og:image" content="https://randompixelstudios.github.io/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://randompixelstudios.github.io/">
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/style.css?v=17">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=37">
   <link rel="icon" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <script src="/assets/consent.js?v=5" defer></script>
-  <script src="/assets/menu.js?v=1" defer></script>
-  <script src="/assets/downloads.js?v=2" defer></script>
-  <script src="/assets/reveal.js?v=1" defer></script>
-  <script src="/assets/slides.js?v=2" defer></script>
-  <script src="/assets/youtube.js?v=1" defer></script>
+  <script src="/assets/consent.js?v=37" defer></script>
+  <script src="/assets/menu.js?v=37" defer></script>
+  <script src="/assets/site.js?v=37" defer></script>
+  <script src="/assets/youtube.js?v=37" defer></script>
+  <script src="/assets/game.js?v=37" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Organization",
-        "name": "RandomPixxel Studios",
+        "name": "Random Pixxel Studios",
         "url": "https://randompixelstudios.github.io/",
         "logo": "https://randompixelstudios.github.io/assets/favicon.png",
         "email": "randompixxelstudios@gmail.com",
@@ -47,7 +46,7 @@
         "url": "https://randompixelstudios.github.io/CamDistanceMeter/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.camdistancemeter",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-        "publisher": {"@type": "Organization", "name": "RandomPixxel Studios"}
+        "publisher": {"@type": "Organization", "name": "Random Pixxel Studios"}
       },
       {
         "@type": "SoftwareApplication",
@@ -58,7 +57,7 @@
         "downloadUrl": "https://modrinth.com/mod/x-to-xray",
         "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-        "publisher": {"@type": "Organization", "name": "RandomPixxel Studios"}
+        "publisher": {"@type": "Organization", "name": "Random Pixxel Studios"}
       },
       {
         "@type": "SoftwareApplication",
@@ -66,19 +65,10 @@
         "operatingSystem": "Android",
         "applicationCategory": "SportsApplication",
         "url": "https://randompixelstudios.github.io/SimpleDart/",
-        "image": "https://randompixelstudios.github.io/assets/sd-screens.webp",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.simpledart.dart_counter",
+        "image": "https://randompixelstudios.github.io/assets/sd/feature.webp",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-        "publisher": {"@type": "Organization", "name": "RandomPixxel Studios"}
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "Facility Manager",
-        "operatingSystem": "Android",
-        "applicationCategory": "GameApplication",
-        "url": "https://randompixelstudios.github.io/FacilityManager/",
-        "image": "https://randompixelstudios.github.io/assets/fm-screens.webp",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-        "publisher": {"@type": "Organization", "name": "RandomPixxel Studios"}
+        "publisher": {"@type": "Organization", "name": "Random Pixxel Studios"}
       }
     ]
   }
@@ -87,157 +77,83 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="wrap">
-      <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="41" height="22">RandomPixxel Studios</a>
-      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="w">
+      <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="41" height="22">Random Pixxel Studios</a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
       <nav aria-label="Main">
-        <a href="/#projects">Projects</a>
-        <a href="/legal.html">Legal</a>
-        <a class="btn sm" href="/#contact">Contact</a>
+        <div class="dd"><button type="button" aria-expanded="false" aria-controls="projects-menu">Projects</button><div class="pop" id="projects-menu"><div><b>Apps</b><a href="/SimpleDart/">Simple Dart</a><a href="/CamDistanceMeter/">Cam Distance Meter</a></div><div><b>Minecraft mods</b><a href="/X-To-Xray/">X To Xray</a><a href="/#mc-skins">MC Skins</a></div></div></div>
+        <a href="/legal.html">Legal</a><a href="/#contact">Contact</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <div class="hero">
-      <div class="bg"></div>
-      <div class="wrap">
-        <h1>Projects,<br><span class="grad">crafted pixel by pixel.</span></h1>
-        <p class="lead">Apps and Minecraft mods by RandomPixxel Studios — focused, lightweight and privacy-friendly.</p>
+    <div class="fly"><div class="pin">
+      <canvas role="img" aria-label="A dart flies to a dartboard on a red wall"></canvas>
+      <div class="t"><div class="w"><h1>Random Pixxel Studios</h1><p>We make free Android apps and Minecraft mods.</p></div></div>
+    </div></div>
+
+    <section class="band red" id="projects">
+      <div class="w split">
+        <div>
+          <img class="app" src="/assets/sd/icon.webp?2" alt="" width="104" height="104">
+          <h2>Simple Dart</h2>
+          <p class="p">Point your phone at the dartboard and throw. The app finds the board, detects your darts and keeps score. Try the counting on this board: tap it to throw.</p>
+          <div class="bs"><a class="gp" href="https://play.google.com/store/apps/details?id=com.simpledart.dart_counter"><img src="/assets/google-play.png" alt="Get it on Google Play" width="196" height="76"></a><a class="b o" href="/SimpleDart/">All features</a></div>
+        </div>
+        <div class="game">
+          <p class="gt">Play it here, right now</p>
+          <div class="stage"><button class="board" type="button" aria-label="Dartboard. Press to throw a dart."><img src="/assets/sd/board.webp" alt="" width="1200" height="1200"></button><canvas class="darts" aria-hidden="true"></canvas><span class="aim" aria-hidden="true"></span><span class="tip" aria-hidden="true">Tap to throw</span></div>
+          <p class="msg" aria-live="polite">First to zero wins. Three darts per turn.</p>
+          <ul class="pl"></ul>
+          <div class="gb"><button class="b l add" type="button">Add player</button><button class="b o again" type="button">New game</button></div>
+          <div class="fxs"><span>See the animations:</span><button type="button" data-fx="1">Double</button><button type="button" data-fx="0">Triple</button><button type="button" data-fx="2">Bull</button><button type="button" data-fx="3">Bullseye</button><button type="button" data-fx="4">180</button></div>
+        </div>
       </div>
+      <div class="reelw"><div class="reel" tabindex="0" role="group" aria-label="Simple Dart pictures"><img src="/assets/sd/shot-1.webp" alt="Simple Dart picture 1 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-2.webp" alt="Simple Dart picture 2 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-3.webp" alt="Simple Dart picture 3 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-4.webp" alt="Simple Dart picture 4 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-5.webp" alt="Simple Dart picture 5 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-6.webp" alt="Simple Dart picture 6 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-7.webp" alt="Simple Dart picture 7 of 8" width="720" height="1280" loading="lazy"><img src="/assets/sd/shot-8.webp" alt="Simple Dart picture 8 of 8" width="720" height="1280" loading="lazy"></div></div>
+      <div class="w"><div class="video one" data-youtube="KdinqMYznhM" data-title="the Simple Dart trailer"><img src="/assets/sd/trailer.webp" alt="" loading="lazy" width="1280" height="720"><div class="in"><button type="button" class="b l" data-load>Play the Simple Dart trailer</button><p>Loads YouTube. Google receives your IP address. <a href="/legal/privacy.html#website-youtube">Privacy</a></p></div></div></div>
+    </section>
+
+    <div class="cmp">
+      <img src="/assets/x/village-xray-off.webp" alt="Minecraft village with fields and a stone tower" width="1920" height="1080"><img class="on" src="/assets/x/village-xray-on.webp" alt="The same view with Xray: only ores, lava and water remain" width="1920" height="1080"><i></i>
+      <input type="range" min="0" max="100" value="55" aria-label="Move between the normal view and Xray">
+      <div class="t"><div class="w"><h2>X To Xray</h2><p class="p">Press X. The ground is gone, the ores stay.</p></div></div>
     </div>
+    <section class="band sky">
+      <div class="w">
+        <p><span class="big num">630,000+</span></p><p class="numl">downloads on Modrinth</p>
+        <p class="p">An open-source Xray mod for Minecraft on Fabric, with 19 more tools for mining, finding and surviving.</p>
+        <div class="bs"><a class="b" href="https://modrinth.com/mod/x-to-xray">Download on Modrinth</a><a class="b o" href="/X-To-Xray/">About the mod</a><a class="b o" href="https://github.com/RandomPixelStudios/X-To-Xray">Source on GitHub</a></div>
+        <div class="vids"><div class="video" data-youtube="YwocKAm6_NM" data-title="the X To Xray trailer"><img src="/assets/x/trailer-2027.webp" alt="" loading="lazy" width="1280" height="720"><div class="in"><button type="button" class="b l" data-load>Play the X To Xray trailer</button><p>Loads YouTube. Google receives your IP address. <a href="/legal/privacy.html#website-youtube">Privacy</a></p></div></div><div class="video" data-youtube="a6wjpcQpVUk" data-title="the server setup tutorial"><img src="/assets/x/underground.webp" alt="" loading="lazy" width="1280" height="720"><div class="in"><button type="button" class="b l" data-load>Play the server setup tutorial</button><p>Loads YouTube. Google receives your IP address. <a href="/legal/privacy.html#website-youtube">Privacy</a></p></div></div></div>
+        <p class="note">Not an official Minecraft service. Not approved by or associated with Mojang or Microsoft.</p>
+      </div>
+    </section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="kicker">Projects</div>
-        <h2>What I'm building.</h2>
-        <p class="sub">A growing collection of apps and mods.</p>
+    <section class="skins" id="mc-skins"><img src="/assets/x/mc-skins.webp" alt="MC Skins: a crowd of Minecraft players, each with a different skin" width="1920" height="1080" loading="lazy">
+      <div class="w split"><h2>MC Skins</h2><div><p class="p">Paint your own skin in 3D, right inside Minecraft, and try it on before you wear it. An early version for Fabric.</p><div class="bs"><a class="b l" href="https://github.com/RandomPixelStudios/MC-Skins/releases">Download MC Skins</a><a class="b o" href="https://github.com/RandomPixelStudios/MC-Skins">Source on GitHub</a></div></div></div></section>
 
-        <!-- Cam Distance Meter -->
-        <div class="featured">
-          <div class="txt">
-            <div class="top">
-              <img src="/assets/cdm-icon.png" alt="" width="56" height="56">
-              <div class="tags"><span class="tag">Android app</span><span class="tag">Free</span><span class="tag">On-device</span></div>
-            </div>
-            <h3>Cam Distance Meter</h3>
-            <p>Turn your phone's camera into a rangefinder. Aim, tap and get an instant distance estimate using dual-camera stereo depth or autofocus — computed entirely on your device.</p>
-            <div class="links">
-              <a class="play" href="https://play.google.com/store/apps/details?id=com.camdistancemeter"><img src="/assets/google-play.png" alt="Get it on Google Play" width="150" height="58"></a>
-              <a class="btn sm ghost" href="/CamDistanceMeter/">View project</a>
-            </div>
-          </div>
-          <a class="pic" href="/CamDistanceMeter/"><img src="/assets/cdm-banner.webp" alt="Cam Distance Meter measuring a table in a living room" width="1475" height="720" loading="lazy"></a>
-        </div>
-
-        <!-- X To Xray -->
-        <div class="featured">
-          <div class="txt">
-            <div class="top">
-              <img class="pixelated" src="/assets/xr-icon-128.png" alt="" width="56" height="56">
-              <div class="tags"><span class="tag">Minecraft mod</span><span class="tag">Fabric</span><span class="tag">Open source</span></div>
-            </div>
-            <h3>X To Xray</h3>
-            <p>A powerful Xray mod for Minecraft: press X to see ores and gather resources much faster. Regularly updated, with an in-game news feed.</p>
-            <p class="stat"><b data-modrinth-downloads>469,000+</b> downloads on Modrinth</p>
-            <p class="notice">Not an official Minecraft service. Not approved by or associated with Mojang or Microsoft.</p>
-            <div class="links">
-              <a class="btn sm" href="https://modrinth.com/mod/x-to-xray">Download on Modrinth</a>
-              <a class="btn sm ghost" href="/X-To-Xray/">View project</a>
-              <a class="btn sm ghost" href="https://github.com/RandomPixelStudios/X-To-Xray">Source on GitHub</a>
-            </div>
-          </div>
-          <div class="pic slides" data-slides>
-            <img class="slide on" src="/assets/xr-banner.webp" alt="Minecraft landscape without and with X To Xray: only ores remain visible" width="1600" height="638" loading="lazy">
-            <img class="slide" src="/assets/xr-dimensions.webp" alt="X To Xray works in both dimensions: ores in the Overworld and in the Nether" width="1280" height="720" loading="lazy">
-            <img class="slide" src="/assets/xr-versions.webp" alt="Supported Minecraft versions of X To Xray" width="1600" height="900" loading="lazy">
-            <div class="slide video" data-youtube="ZowLxldxdNk">
-              <div class="yt-placeholder">
-                <p>This video is hosted on YouTube. It is only loaded after you accept optional services.</p>
-                <button type="button" class="btn sm ghost" data-cookie-settings>Cookie settings</button>
-              </div>
-            </div>
-            <div class="slide video" data-youtube="a6wjpcQpVUk">
-              <div class="yt-placeholder">
-                <p>This video is hosted on YouTube. It is only loaded after you accept optional services.</p>
-                <button type="button" class="btn sm ghost" data-cookie-settings>Cookie settings</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Simple Dart -->
-        <div class="featured">
-          <div class="txt">
-            <div class="top">
-              <img src="/assets/sd-icon.png" alt="" width="56" height="56">
-              <div class="tags"><span class="tag">Android app</span><span class="tag">Free</span><span class="tag">Offline</span><span class="tag">Coming soon</span></div>
-            </div>
-            <h3>Simple Dart</h3>
-            <p>The no-fuss darts scorer for 301, 501 and training. Tap each dart on a realistic board or type the total, hear the remaining score announced, and track stats and rankings for every player — no account, no internet, all data stays on your device.</p>
-            <p class="soon">Soon on Google Play</p>
-            <div class="links">
-              <a class="btn sm ghost" href="/SimpleDart/">View project</a>
-            </div>
-          </div>
-          <div class="pic slides" data-slides>
-            <img class="slide on" src="/assets/sd-screens.webp" alt="Simple Dart on three phones: home screen, a 301 game on the dartboard and the winner screen" width="1600" height="900" loading="lazy">
-            <img class="slide" src="/assets/sd-banner.webp" alt="Simple Dart features: 301, 501 and training, voice callouts, stats and ranking, 23 languages, 100% offline" width="1024" height="500" loading="lazy">
-            <div class="slide video" data-youtube="J8dpa32N4fU">
-              <div class="yt-placeholder">
-                <p>This video is hosted on YouTube. It is only loaded after you accept optional services.</p>
-                <button type="button" class="btn sm ghost" data-cookie-settings>Cookie settings</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Facility Manager -->
-        <div class="featured">
-          <div class="txt">
-            <div class="top">
-              <img src="/assets/fm-icon.png" alt="" width="56" height="56">
-              <div class="tags"><span class="tag">Android game</span><span class="tag">Free</span><span class="tag">Offline</span><span class="tag">Coming soon</span></div>
-            </div>
-            <h3>Facility Manager</h3>
-            <p>A relaxing 3D tycoon game: run hotels, shops, a cinema and a casino, hire staff, unlock upgrades, trade stocks and stack millions in your vault — no account, no ads, all progress stays on your device.</p>
-            <p class="soon">Soon on Google Play</p>
-            <div class="links">
-              <a class="btn sm ghost" href="/FacilityManager/">View project</a>
-            </div>
-          </div>
-          <div class="pic slides" data-slides>
-            <img class="slide on" src="/assets/fm-screens.webp" alt="Facility Manager: a hotel, a coffee shop with a taxi on the street and a stock trading office" width="1600" height="900" loading="lazy">
-            <img class="slide" src="/assets/fm-banner.webp" alt="Facility Manager: stack millions in your vault and open a cinema" width="1600" height="900" loading="lazy">
-          </div>
+    <a class="photo" href="/CamDistanceMeter/" style="display:block"><img src="/assets/cdm-banner.webp" alt="Cam Distance Meter on a phone in a living room, measuring a wooden table: 0.47 m" width="1475" height="720" loading="lazy"></a>
+    <section class="band blue">
+      <div class="w split">
+        <div><img class="app" src="/assets/cdm-icon.png?2" alt="" width="104" height="104"><h2>Cam Distance Meter</h2></div>
+        <div>
+          <p class="p">How far away is the table? Aim, tap and get an estimate from your phone's camera, in metres and feet. Everything is calculated on your device. It works best below one metre.</p>
+          <div class="bs"><a class="gp" href="https://play.google.com/store/apps/details?id=com.camdistancemeter"><img src="/assets/google-play.png" alt="Get it on Google Play" width="196" height="76"></a><a class="b o" href="/CamDistanceMeter/">About the app</a></div>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="wrap">
-        <div class="contact">
-          <div class="kicker">Contact</div>
-          <h2>Have a question or idea?</h2>
-          <p class="sub">Support requests, feedback or business inquiries — I'd love to hear from you.</p>
-          <a class="btn" href="mailto:randompixxelstudios@gmail.com">randompixxelstudios@gmail.com</a>
-          <a class="btn ghost" href="/discord/">Join our Discord</a>
-          <p class="kofi"><a href="https://ko-fi.com/randompixxelstudios" target="_blank" rel="noopener"><img src="/assets/kofi.png" alt="Buy Me a Coffee at ko-fi.com" width="143" height="36"></a></p>
-        </div>
+    <section class="band yellow" id="contact">
+      <div class="w">
+        <h2>Have a question or idea?</h2>
+        <a class="big mail" href="mailto:randompixxelstudios@gmail.com">randompixxelstudios@gmail.com</a>
+        <div class="bs" style="margin-top:40px"><a class="b" href="https://www.youtube.com/@RandomPixxelStudios">Our YouTube channel</a><a class="kofi" href="https://ko-fi.com/randompixxelstudios" target="_blank" rel="noopener"><img src="/assets/kofi.png" alt="Buy Me a Coffee at ko-fi.com" width="215" height="54"></a></div>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="wrap">
-      <span>© 2026 RandomPixxel Studios – John Weide</span>
-      <nav aria-label="Footer">
-        <a href="/legal.html#website">Legal Notice</a>
-        <a href="/legal.html#website-privacy">Privacy</a>
-        <a href="#" data-cookie-settings>Cookie settings</a>
-        <a href="/discord/">Discord</a>
-        <a href="mailto:randompixxelstudios@gmail.com">Contact</a>
-      </nav>
+    <div class="w">
+      <span>© 2027 Random Pixxel Studios, John Weide</span>
+      <nav aria-label="Footer"><a href="/legal/notice.html">Legal notice</a><a href="/legal/privacy.html">Website privacy policy</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:randompixxelstudios@gmail.com">Contact</a></nav>
     </div>
   </footer>
 </body>
